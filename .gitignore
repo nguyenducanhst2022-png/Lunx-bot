@@ -1,0 +1,6 @@
+# Local temporary and downloaded files
+tmp/
+downloads/
+
+# Root build output (generated artifacts)
+dist/
